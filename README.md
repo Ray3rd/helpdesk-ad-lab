@@ -1,6 +1,6 @@
 # Help Desk & Active Directory Home Lab
 
-A working IT help desk I built at home to practice real end-user support. It runs a ticketing system, a Windows domain, and a Windows 10 workstation, and I worked 15 tickets through it from the user's request to a documented fix.
+A working IT help desk I built at home to practice real end-user support. It runs a ticketing system, a Windows domain, and a Windows 10 workstation, and I worked tickets through it from the user's request to a documented fix.
 
 ## What's in the lab
 
